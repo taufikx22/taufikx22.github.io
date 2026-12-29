@@ -1,0 +1,383 @@
+[
+  {
+    "title": "AtlasGraph",
+    "url": "https://github.com/taufikx22/AtlasGraph",
+    "featured": true,
+    "category": "AI systems",
+    "maturity": "implemented",
+    "summary": "Hybrid knowledge-graph and vector RAG workbench for enterprise technical documentation.",
+    "description": "An experimental retrieval system that combines graph traversal with document retrieval while preserving source-level evidence and comparing retrieval strategies.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "Knowledge graphs",
+      "Vector retrieval",
+      "Cypher",
+      "Pytest"
+    ],
+    "highlights": [
+      "Hybrid retrieval and graph traversal",
+      "Shared chunk provenance and citation validation",
+      "Access-control-aware retrieval",
+      "Controlled retrieval benchmarks"
+    ],
+    "context": "The included benchmark uses synthetic documents and deterministic generation.",
+    "demo": "https://atlasgraph-wsth.onrender.com/",
+    "checked": "2026-12-29",
+    "image": {
+      "src": "assets/works/atlasgraph.svg",
+      "alt": "AtlasGraph logo",
+      "kind": "logo"
+    }
+  },
+  {
+    "title": "DocuFoundry",
+    "url": "https://github.com/taufikx22/DocuFoundry",
+    "featured": true,
+    "category": "Backend & data",
+    "maturity": "implemented",
+    "summary": "Document intelligence platform that ingests, extracts, validates and reviews structured information from PDF and image documents.",
+    "description": "A pipeline with durable ingestion and processing jobs, document deduplication, region-level evidence, schema validation and a human review queue.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "PyMuPDF",
+      "SQLite",
+      "SQLAlchemy",
+      "OCR"
+    ],
+    "highlights": [
+      "SHA-256 deduplication",
+      "Durable background processing",
+      "Field extraction and evidence bounding boxes",
+      "Validation and human review",
+      "SQL analytics"
+    ],
+    "context": "OCR is optional. The included benchmark uses synthetic data."
+  },
+  {
+    "title": "Campaign Budget Agent",
+    "url": "https://github.com/taufikx22/multimodal-campaign-budget-agent",
+    "featured": true,
+    "category": "AI agents / analytics",
+    "maturity": "competition",
+    "summary": "Evidence-grounded multimodal agent for marketing budget allocation, A/B comparison and creative analysis.",
+    "description": "Processes constrained campaign requests over historical SQLite evidence and image/video assets, generating structured plans with tool provenance and an independent deterministic audit.",
+    "technologies": [
+      "Python",
+      "SQLite",
+      "PyAV",
+      "Pandas",
+      "LLM orchestration",
+      "Pytest"
+    ],
+    "highlights": [
+      "Temporal evidence retrieval",
+      "Budget and decision constraints",
+      "Multimodal creative inspection",
+      "Atomic checkpoints",
+      "Independent output validation"
+    ],
+    "context": "Competition prototype for HackerRank Orchestrate, December 2026.",
+    "results": "HackerRank Orchestrate (December 2026)\nGlobal Rank 333 · Top 8%\nBuilt a multimodal campaign budget agent for this global AI engineering competition with 4,400+ participants."
+  },
+  {
+    "title": "MarketPulse",
+    "url": "https://github.com/taufikx22/MarketPulse",
+    "featured": true,
+    "category": "Analytics & data",
+    "maturity": "implemented",
+    "summary": "Consumer and e-commerce intelligence platform for ingesting, analyzing and visualizing customer feedback.",
+    "description": "Combines review ingestion, data cleaning, sentiment and theme enrichment, statistical anomaly detection and a dashboard for investigating issues with evidence.",
+    "technologies": [
+      "Python",
+      "Next.js",
+      "SQLAlchemy",
+      "PostgreSQL",
+      "SQLite",
+      "ChromaDB",
+      "Docker"
+    ],
+    "highlights": [
+      "Multi-source review ingestion",
+      "Cleaned and deduplicated records",
+      "Sentiment and theme analysis",
+      "Anomaly detection with review evidence",
+      "Dashboard and SQL-backed persistence"
+    ]
+  },
+  {
+    "title": "PRAGATI",
+    "url": "https://github.com/taufikx22/PRAGATI",
+    "featured": true,
+    "category": "AI systems / product",
+    "maturity": "prototype",
+    "summary": "Offline-first teacher-training PWA that turns educational material into accessible, personalized microlearning modules.",
+    "description": "Designed for educators in low-connectivity environments, combining a progressive web application with local-model-assisted educational content and a teacher-training workflow.",
+    "technologies": [
+      "React",
+      "PWA",
+      "FastAPI",
+      "ChromaDB",
+      "Ollama",
+      "Ministral"
+    ],
+    "highlights": [
+      "Service worker caching and background sync",
+      "Learning modules and dashboard",
+      "Local LLM-assisted content",
+      "Retrieval from training materials"
+    ],
+    "context": "Translation is experimental and disabled in this prototype.",
+    "results": "Innovation for Education Equity Hackathon (January 2026)\nNational finalist · Top 12\nLed my team to the national finals out of 1,893 teams with PRAGATI, an offline-first teacher training app.",
+    "demo": "https://pragati-prototype.vercel.app/",
+    "checked": "2026-12-29"
+  },
+  {
+    "title": "Winsock ThreadPool Server",
+    "url": "https://github.com/taufikx22/Winsock-ThreadPool-Server",
+    "featured": true,
+    "category": "Systems & networking",
+    "maturity": "implemented",
+    "summary": "Multithreaded TCP server in modern C++ with pooled workers, synchronized queues and pluggable request handlers.",
+    "description": "Windows networking project demonstrating socket lifecycle management, concurrency, safe queueing and HTTP/echo request strategies.",
+    "technologies": [
+      "C++17",
+      "Winsock2",
+      "Threads",
+      "RAII",
+      "Condition variables",
+      "GoogleTest"
+    ],
+    "highlights": [
+      "Fixed thread pool",
+      "Synchronized job queue",
+      "Socket/resource lifecycle management",
+      "HTTP and echo strategies",
+      "Tests and load client"
+    ]
+  },
+  {
+    "title": "DriftGuard",
+    "url": "https://github.com/taufikx22/DriftGuard",
+    "featured": false,
+    "category": "AI reliability / MLOps",
+    "maturity": "implemented",
+    "summary": "AI regression detection and release-gating workbench that compares model versions and produces auditable verdicts.",
+    "description": "Evaluates baseline and candidate model behavior across test cases and slices, applies statistical checks and exposes release decisions with supporting evidence.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "React",
+      "SQLAlchemy",
+      "PostgreSQL",
+      "Prometheus",
+      "Grafana"
+    ],
+    "highlights": [
+      "Baseline/candidate comparisons",
+      "Statistical slice testing",
+      "PASS/WARN/BLOCK release gates",
+      "Regression and contamination checks",
+      "Audit trail and monitoring"
+    ],
+    "image": {
+      "src": "assets/works/driftguard.webp",
+      "alt": "DriftGuard release gate comparing two model runs and listing regression evidence",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "title": "TraceSleuth",
+    "url": "https://github.com/taufikx22/TraceSleuth",
+    "featured": false,
+    "category": "AI reliability / observability",
+    "maturity": "implemented",
+    "summary": "AI pipeline failure-forensics platform that inspects execution traces, identifies suspicious spans and replays incidents.",
+    "description": "Uses application telemetry and a failure taxonomy to investigate semantic failures, support counterfactual replay and export regression tests.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "OpenTelemetry",
+      "SQLAlchemy",
+      "Docker",
+      "Pytest"
+    ],
+    "highlights": [
+      "Span-tree inspection",
+      "Failure taxonomy and suspicious-span detection",
+      "Counterfactual replay",
+      "Redaction and regression export",
+      "Optional grounded LLM explanations"
+    ],
+    "context": "The investigation workflow runs against a controlled demonstration pipeline.",
+    "image": {
+      "src": "assets/works/tracesleuth.webp",
+      "alt": "TraceSleuth workbench with an incident list and nested trace spans",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "title": "PULSE60",
+    "url": "https://github.com/taufikx22/flam-project",
+    "featured": false,
+    "category": "Frontend & real-time systems",
+    "maturity": "implemented",
+    "summary": "High-performance real-time telemetry dashboard with streaming charts, data virtualization and a dedicated worker.",
+    "description": "A TypeScript dashboard designed around efficient chart rendering, a bounded stream buffer, data aggregation and a responsive real-time interface.",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Canvas",
+      "SVG",
+      "Web Workers",
+      "SSE"
+    ],
+    "highlights": [
+      "Real-time charting and streaming updates",
+      "Ring-buffer storage and downsampling",
+      "Virtualized tabular data",
+      "Web Worker data processing"
+    ],
+    "context": "The dashboard uses simulated telemetry and demo sign-in profiles.",
+    "demo": "https://flam-project-mocha.vercel.app/login",
+    "checked": "2026-12-29",
+    "image": {
+      "src": "assets/works/flam-project.webp",
+      "alt": "PULSE60 dashboard with simulated telemetry, frame rate and latency panels",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "title": "LumenDocs",
+    "url": "https://github.com/taufikx22/LumenDocs",
+    "featured": false,
+    "category": "Full-stack AI",
+    "maturity": "implemented",
+    "summary": "Local-first document chat workspace supporting local and hosted language models with passage-level source excerpts.",
+    "description": "Full-stack document assistant with persistent conversations, document attachments, interchangeable model providers and local lexical document retrieval.",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "FastAPI",
+      "Python",
+      "SQLite",
+      "FTS5",
+      "BM25"
+    ],
+    "highlights": [
+      "PDF/DOCX/HTML/TXT input",
+      "Model switching and provider registry",
+      "Local conversation persistence",
+      "Passage retrieval and source excerpts",
+      "Local GGUF/Ollama/LM Studio support"
+    ],
+    "image": {
+      "src": "assets/works/lumendocs.webp",
+      "alt": "LumenDocs chat workspace with file attachments, model selection and document prompts",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "title": "VerdictLab",
+    "url": "https://github.com/taufikx22/VerdictLab",
+    "featured": false,
+    "category": "ML evaluation & statistics",
+    "maturity": "implemented",
+    "summary": "Evaluation workbench that measures automated LLM judge agreement, bias, calibration and uncertainty.",
+    "description": "Analyzes agreement and systematic judge behavior, compares calibration/cascade strategies and gates releases using reproducible evaluation evidence.",
+    "technologies": [
+      "Python",
+      "NumPy",
+      "SciPy",
+      "scikit-learn",
+      "pandas",
+      "Pytest"
+    ],
+    "highlights": [
+      "Judge agreement and bias analysis",
+      "Out-of-sample calibration",
+      "Bootstrap uncertainty",
+      "Ensemble/abstention experiments",
+      "Release gate and provenance"
+    ],
+    "context": "The default experiment uses synthetic examples and simulated judges."
+  },
+  {
+    "title": "VeriHealth AI",
+    "url": "https://github.com/taufikx22/verihealth-ai",
+    "featured": false,
+    "category": "AI agents / data quality",
+    "maturity": "prototype",
+    "summary": "Multi-agent provider-data validation prototype for extracting, checking and reviewing healthcare provider records.",
+    "description": "Uses agent-based validation, PDF parsing and a review workflow to identify inconsistencies and support inspection of structured provider information.",
+    "technologies": [
+      "Python",
+      "CrewAI",
+      "FastAPI",
+      "Ollama",
+      "PyPDF2",
+      "Next.js"
+    ],
+    "highlights": [
+      "Document and provider-data intake",
+      "Agent-based validation/enrichment",
+      "NPI lookup",
+      "Batch review interface"
+    ],
+    "context": "The map verification step is a placeholder."
+  },
+  {
+    "title": "ResDeblurNet — Image Deblurring",
+    "url": "https://github.com/taufikx22/Image_Deblurring",
+    "featured": false,
+    "category": "Computer vision / deep learning",
+    "maturity": "prototype",
+    "summary": "PyTorch image-restoration model using a residual encoder-decoder network with channel attention and skip connections.",
+    "description": "Implements an image-deblurring architecture and training/inference workflow, combining pixel, structural and perceptual reconstruction losses.",
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "Computer vision",
+      "CNNs",
+      "SSIM",
+      "Jupyter"
+    ],
+    "highlights": [
+      "Residual learning",
+      "Squeeze-and-excitation attention",
+      "Encoder-decoder skip connections",
+      "Training and inference workflow",
+      "PSNR/SSIM evaluation methodology"
+    ]
+  },
+  {
+    "title": "The Reading Nook",
+    "url": "https://github.com/taufikx22/TODO",
+    "featured": false,
+    "category": "Full-stack / UI",
+    "maturity": "implemented",
+    "summary": "Literary-themed personal library and task organization app with a custom bookshelf interface and editable notes.",
+    "description": "A small full-stack React application that represents tasks as books, allows organization and editing, and persists data through a local Express API.",
+    "technologies": [
+      "React",
+      "Vite",
+      "Express",
+      "JavaScript",
+      "REST",
+      "JSON"
+    ],
+    "highlights": [
+      "Custom bookshelf/spine interface",
+      "Book/task editing and organization",
+      "Editable notes",
+      "Simple JSON-backed persistence"
+    ],
+    "image": {
+      "src": "assets/works/todo.webp",
+      "alt": "Books arranged on shelves for current, planned and finished reading",
+      "kind": "screenshot"
+    }
+  }
+]

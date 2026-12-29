@@ -1,0 +1,12 @@
+﻿.panel[data-app="socials"] main { padding:14px; }
+.contacts { display:grid; gap:8px; }
+.contacts h1 { margin:0 0 3px; font-size:24px; }
+.contacts a { display:grid; grid-template-columns:44px 1fr auto; align-items:center; gap:12px;
+  color:#181832; text-decoration:none; padding:7px 10px; background:#e6e5f3;
+  border:2px solid #242345; box-shadow:2px 2px #242345; line-height:1.35; }
+.contacts svg { width:44px; height:44px; border:2px solid; filter:none; }
+.contacts small { color:#454465; font-weight:normal; font-size:13px; }
+.contacts b { font-size:20px; }
+.contacts a:is(:hover,:focus-visible) { background:#fff1a9; }
+.contacts a:active { transform:translate(2px,2px); box-shadow:none; }
+@media(max-width:380px){ .contacts small {font-size:12px} .contacts a {padding:7px;gap:8px} }

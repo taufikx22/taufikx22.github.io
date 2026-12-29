@@ -1,0 +1,24 @@
+{
+  "achievements": [
+    {
+      "date": "December 2026",
+      "title": "HackerRank Orchestrate",
+      "note": "Built a multimodal campaign budget agent for this global AI engineering competition with 4,400+ participants.",
+      "project": "multimodal-campaign-budget-agent",
+      "linkLabel": "Campaign Budget Agent →",
+      "result": "Global Rank 333 · Top 8%"
+    },
+    {
+      "date": "January 2026",
+      "title": "Innovation for Education Equity Hackathon",
+      "note": "Led my team to the national finals out of 1,893 teams with PRAGATI, an offline-first teacher training app.",
+      "project": "PRAGATI",
+      "linkLabel": "Explore PRAGATI →",
+      "result": "National finalist · Top 12"
+    }
+  ],
+  "posts": [],
+  "books": [],
+  "manga": [],
+  "lightNovels": []
+}

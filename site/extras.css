@@ -1,0 +1,105 @@
+.utility,.explorer {font-size:14px}
+.utility button,.utility select,.explorer button {
+  background:#d6d6de; color:#15152f; border:2px outset white; padding:6px 9px;
+  margin:0; font-weight:bold; text-decoration:none;
+}
+.panel main button:disabled { opacity:.6; cursor:default }
+.utility>div,.explorer .toolbar,.explorer nav {
+  display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:10px
+}
+.utility>div {justify-content:space-between;border-bottom:1px dotted #787891;padding-bottom:6px}
+.utility pre {white-space:pre-wrap;margin:0 0 10px;color:#372d91}
+.utility small {color:#373769}
+.explorer .toolbar {background:#c8c9d1;padding:5px;flex-wrap:nowrap;flex:none;margin:0;border-bottom:2px solid #8c8da5}
+.explorer output {background:white;flex:1;min-width:85px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;border:2px inset;padding:4px}
+.work-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:16px}
+.explorer canvas {display:block;width:100%;max-width:640px;image-rendering:pixelated;margin:0 auto 14px}
+.explorer a {margin-right:14px}
+.explorer .page p {white-space:pre-wrap}
+.explorer [aria-pressed=true] {background:navy;color:white}
+.utility h1 {font-size:24px}
+@media(max-width:480px){
+  .utility button,.explorer button {padding:5px;font-size:12px}
+  .explorer .toolbar {gap:2px}
+}
+
+.explorer .work-grid button {
+  display:flex; flex-direction:column; text-align:left; padding:0; overflow:hidden;
+  background:#f0efff; border:2px solid #191938; box-shadow:3px 3px #191938;
+}
+.explorer .work-grid canvas { margin:0; border-bottom:2px solid #191938; }
+.work-grid b { font-size:17px; line-height:1.2; padding:12px 12px 6px; }
+.work-grid button > span { font-weight:normal; font-size:14px; line-height:1.35; padding:0 12px 14px; }
+.explorer .work-grid button:is(:hover,:focus-visible) { background:#fff0b8; }
+.explorer .work-grid button:active { transform:translate(3px,3px); box-shadow:none; }
+.explorer .page nav { display:flex; gap:6px; flex-wrap:wrap; }
+.explorer .page p { max-width:80ch; }
+.explorer .page a { display:inline-block; padding:6px 0; }
+
+.panel[data-app="works"] main {container-type:inline-size;padding:0;overflow:hidden}
+.explorer {color:#191938;height:100%;display:flex;flex-direction:column}
+.explorer > nav {flex:none;margin:0;padding:5px;max-height:22%;overflow:auto;background:#e2e2ef}
+.explorer > nav:empty {display:none}
+.explorer .page {flex:1;min-height:0;overflow:auto;padding:clamp(12px,2.6cqw,28px);padding-top:12px}
+.explorer .page.project-open {padding-inline:max(clamp(14px,3cqw,32px),calc((100% - 1440px)/2))}
+.explorer .work-more {margin-top:clamp(24px,4cqh,48px)}
+.work-more h2 {display:flex;align-items:center;gap:16px;font-size:18px;margin:0 0 12px}
+.work-more h2::after {content:'';height:8px;flex:1;background:repeating-linear-gradient(-45deg,#635db0 0 3px,transparent 3px 6px)}
+.work-more > div {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.explorer .work-more button {display:flex;flex-direction:column;text-align:left;padding:0;background:#f0efff;border:2px solid #191938;box-shadow:3px 3px #191938}
+.explorer .work-more button:is(:hover,:focus-visible) {background:#fff0b8}
+.work-more b {padding:10px 12px 3px;font-size:16px;line-height:1.2}
+.work-more small {padding:0 12px 10px;color:#393373}
+.explorer .work-more canvas {margin:0;border-bottom:2px solid #191938}
+@container (min-width:1100px) {
+  .work-detail {font-size:clamp(16px,1.15cqw,18px);gap:4cqw}
+  .explorer .work-heading {margin:22px 0 28px}
+  .explorer .work-heading h1 {font-size:38px}
+  .explorer .work-media canvas {max-width:none}
+  .explorer .work-tech span,.explorer .work-note,.work-detail .work-meta small {font-size:14px}
+  .work-detail h2 {font-size:18px}
+}
+@container (max-width:720px) {
+  .work-more > div {grid-template-columns:1fr;gap:12px}
+  .explorer .work-more button {display:grid;grid-template-columns:32% 1fr;align-items:center}
+  .explorer .work-more canvas {grid-row:1/3;border:0}
+  .work-more b {font-size:14px}
+}
+.explorer .toolbar output {min-width:0}
+.explorer .work-filters {display:flex;gap:6px;margin:8px 0 16px;flex-wrap:wrap}
+.explorer .work-filters:empty {display:none}
+.work-meta,.work-tech,.work-heading,.work-actions {display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.work-meta small {font-size:12px;color:#393373;font-weight:bold;line-height:1.3}
+.work-meta strong,.work-tech span {padding:2px 6px;border:1px solid #30266f;font-size:12px;background:#b6f5e3}
+.work-meta strong {background:#ffde96}
+.work-grid .work-meta {padding:12px 12px 0}
+.work-grid b {padding-top:6px}
+.work-heading {margin:14px 0 20px;gap:12px}
+.work-heading img {width:42px;height:42px}
+.work-heading h1 {margin:0;line-height:1.15;font-size:clamp(22px,4cqw,32px);flex:1 1 260px}
+.work-actions {gap:10px}
+.explorer .work-actions a {padding:7px 10px;margin:0;border:2px solid #181938;box-shadow:2px 2px #181938;background:#dcd8ff;color:#191938;text-decoration:none}
+.explorer .work-actions a:nth-child(2) {background:#9df4da}
+.explorer .work-actions a:hover {background:#ffdf8e}
+.work-detail {display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3cqw,32px);font-size:15px}
+.work-detail > div {min-width:0}
+.work-detail nav {margin:12px 0}
+.work-detail ul {padding-left:21px}
+.work-detail li+li {margin-top:6px}
+.work-detail h2 {font-size:16px;margin:16px 0 5px}
+.work-note {padding-left:10px;border-left:3px solid #7162b0}
+.explorer .work-media .screenshot {display:block;width:100%;margin:0 0 12px;padding:0 0 6px;cursor:zoom-in}
+.work-media dialog {background:#e2e3eb;border:3px outset #ccc;max-width:96vw;max-height:94dvh;padding:8px}
+.work-media dialog::backdrop {background:#090824cd}
+.work-media dialog button {display:block;margin:0 0 8px auto}
+.work-media dialog img {width:auto;max-width:90vw;max-height:78dvh;object-fit:contain}
+.work-media img {display:block;width:100%;height:auto;border:3px inset #acadc4;margin-bottom:4px}
+.work-media span {font-size:14px}
+.work-media small,.work-note {font-size:13px;color:#4a4870}
+@container (max-width:680px) {
+  .work-detail {grid-template-columns:100%}
+  .explorer .toolbar button {padding:6px}
+  .explorer .toolbar {gap:3px}
+  .work-heading {margin-bottom:16px}
+  .work-heading h1 {flex-basis:160px}
+}

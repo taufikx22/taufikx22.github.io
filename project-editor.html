@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TFKX22 | Works editor</title>
+<style>
+  * { box-sizing:border-box }
+  body { background:#101331; color:#fff; max-width:750px; margin:6vh auto; padding:0 20px; font:16px/1.5 "Courier New", Courier, monospace }
+  h1, output, a { color:#94efd5 }
+  header, fieldset { margin-bottom:22px }
+  fieldset { background:#e2e3eb; color:#111438; border:3px outset white; box-shadow:5px 6px #070820 }
+  legend { background:#1428b7; color:white; padding:2px 10px }
+  code { font-family:inherit }
+  button,input,textarea { padding:8px; font:inherit; color:#111438 }
+  input,textarea { display:block; width:100%; margin:2px 0 14px; border:2px inset }
+  button { font-weight:bold; background:#e2e3eb; border:3px outset white; cursor:pointer; margin-bottom:6px }
+  button:active { border-style:inset }
+  button[type=submit] { background:#94efd5 }
+  output { display:block; margin:12px 0 }
+  #matches p { display:flex; flex-wrap:wrap; align-items:center; gap:12px; border-bottom:1px solid #55577c; padding-bottom:8px }
+  #matches a { overflow-wrap:anywhere }
+</style>
+<header>
+  <small>TFKX22 / LOCAL EDITOR</small>
+  <h1>Works</h1>
+  <p>Open <code>site/projects.json</code> in Chrome or Edge. This edits the public copy. Rebuilding from portfolio-projects.json replaces these edits. Save changes, then refresh your local preview. Changes go live when you redeploy the site.</p>
+  <button id="open">Open projects.json</button>
+  <output role="status"></output>
+</header>
+<form hidden>
+  <button id="discover" type="button">Check GitHub for project links</button>
+  <section id="matches" aria-label="GitHub suggestions"></section>
+  <div id="rows"></div>
+  <button type="button" id="new">+ Add work</button>
+  <button type="submit">Save changes</button>
+</form>
+<template>
+  <fieldset>
+    <legend>Work</legend>
+    <label>Title<input required name="title" pattern=".*\S.*"></label>
+    <label>Work URL<input required type="url" pattern="https?://.+" name="url" placeholder="https://"></label>
+    <label>Card summary<textarea name="summary" rows="2"></textarea></label>
+    <label>Category<input name="category"></label>
+    <label><input type="checkbox" name="featured" style="display:inline;width:auto"> Featured</label>
+    <label>Description<textarea name="description" rows="3"></textarea></label>
+    <label>Architecture (optional)<textarea name="architecture" rows="3"></textarea></label>
+    <label>Results (optional)<textarea name="results" rows="3"></textarea></label>
+    <label>Deployment URL (optional)<input type="url" pattern="https?://.+" name="demo"></label>
+    <label>Link label (optional)<input name="demoLabel" placeholder="Live demo"></label>
+    <button type="button" data-move="-1">↑ Up</button>
+    <button type="button" data-move="1">↓ Down</button>
+    <button type="button" data-remove>Remove</button>
+  </fieldset>
+</template>
+<script>
+const form = document.querySelector('form');
+const rows = document.querySelector('#rows');
+const statusLine = document.querySelector('output');
+const openFile = document.querySelector('#open');
+let file, original, dirty = false;
+const report = text => statusLine.textContent = text;
+const markDirty = () => { dirty = true; report('Unsaved changes'); };
+if (!window.showOpenFilePicker) {
+  openFile.disabled = true;
+  report('Open this file directly in desktop Chrome or Edge to enable editing.');
+}
+
+function add(project = {title:'', url:'', description:''}) {
+  const row = document.querySelector('template').content.firstElementChild.cloneNode(true);
+  row.project = project;
+  for (const field of row.querySelectorAll('[name]')) {
+    if(field.type==='checkbox')field.checked=!!project[field.name];
+    else field.value=project[field.name]||'';
+  }
+  row.querySelector('[data-remove]').onclick = () => { row.remove(); markDirty(); };
+  for (const button of row.querySelectorAll('[data-move]')) {
+    button.onclick = () => {
+      if (button.dataset.move === '-1' && row.previousElementSibling) row.previousElementSibling.before(row);
+      if (button.dataset.move === '1' && row.nextElementSibling) row.nextElementSibling.after(row);
+      markDirty();
+    };
+  }
+  rows.append(row);
+}
+function validProject(p) {
+  return p && (p.featured===undefined || typeof p.featured==='boolean') &&
+    ['technologies','highlights'].every(k=>!p[k] || (Array.isArray(p[k]) && p[k].every(v=>typeof v==='string'))) &&
+    (!p.demo || (/^https?:\/\//.test(p.demo) && URL.canParse(p.demo))) &&
+    ['title','url','description'].every(k => typeof p[k] === 'string') &&
+    p.title.trim() && /^https?:\/\//.test(p.url) && URL.canParse(p.url);
+}
+openFile.onclick = async () => {
+  if (dirty && !confirm('Discard unsaved changes?')) return;
+  try {
+    const [handle] = await window.showOpenFilePicker({types:[{description:'Works',accept:{'application/json':['.json']}}]});
+    const text = await (await handle.getFile()).text();
+    const data = JSON.parse(text);
+    if (handle.name !== 'projects.json' || !Array.isArray(data) || !data.every(validProject)) {
+      throw Error('Choose the projects.json file from the site folder.');
+    }
+    original = text;
+    file = handle;
+    matches.replaceChildren();
+    rows.replaceChildren();
+    data.forEach(add);
+    form.hidden = dirty = false;
+    report(data.length + ' entries loaded');
+  } catch (error) { if (error.name !== 'AbortError') report(error.message); }
+};
+const discover=document.querySelector('#discover');
+const matches=document.querySelector('#matches');
+const normalize=url=>url.toLowerCase().replace(/\/$/,'');
+function findWork(url){
+  return Array.from(rows.children).find(row=>normalize(row.elements.namedItem('url').value.trim())===normalize(url));
+}
+function suggest(repo){
+  const url=repo.html_url,demo=repo.homepage.trim();
+  const existing=findWork(url);
+  if(existing && existing.elements.namedItem('demo').value===demo)return;
+  const row=document.createElement('p');
+  for(const [label,href] of [[repo.name,url],[new URL(demo).hostname+' ↗',demo]]){
+    const a=document.createElement('a');
+    a.textContent=label;a.href=href;a.target='_blank';a.rel='noopener noreferrer';
+    row.append(a);
+  }
+  const button=document.createElement('button');
+  button.type='button';
+  button.textContent=existing?'Update link':'+ Add draft';
+  button.onclick=()=>{
+    const current=findWork(url);
+    if(current){
+      const field=current.elements.namedItem('demo');
+      if(field.value && field.value!==demo && !confirm('Replace '+field.value+' with '+demo+'?'))return;
+      field.value=demo;
+      current.elements.namedItem('demoLabel').value='Project site';
+    }else{
+      add({title:repo.name,url,description:repo.description||'',demo,demoLabel:'Project site'});
+    }
+    row.remove();markDirty();
+  };
+  row.append(button);matches.append(row);
+}
+discover.onclick=async()=>{
+  discover.disabled=openFile.disabled=true;
+  matches.replaceChildren();report('Checking public GitHub repositories…');
+  try{
+    const repos=[];
+    for(let page=1;;page++){
+      const response=await fetch('https://api.github.com/users/taufikx22/repos?type=owner&per_page=100&page='+page);
+      if(!response.ok)throw Error('GitHub returned '+response.status);
+      const batch=await response.json();
+      repos.push(...batch);
+      if(batch.length<100)break;
+    }
+    for(const repo of repos){
+      if(repo.fork || repo.archived || !repo.homepage || !/^https?:\/\//i.test(repo.homepage.trim()) ||
+         !URL.canParse(repo.homepage) || !/^https:\/\/github\.com\/taufikx22\//i.test(repo.html_url))continue;
+      suggest(repo);
+    }
+    report('Checked '+repos.length+' public repositories. '+matches.children.length+
+      ' new or changed website links. Check each destination before saving.');
+  }catch(error){report('Could not check GitHub. '+error.message+'. Your entries are unchanged.');}
+  finally{discover.disabled=openFile.disabled=false;}
+};
+document.querySelector('#new').onclick = () => {
+  add();
+  rows.lastElementChild.querySelector('input').focus();
+  markDirty();
+};
+form.oninput = markDirty;
+form.onsubmit = async event => {
+  event.preventDefault();
+  const data = Array.from(rows.children, row => {
+    const project={...row.project};
+    for(const input of row.querySelectorAll('[name]')){
+      const value=input.type==='checkbox'?input.checked:input.value.trim();
+      if(value || input.name in project || input.name==='description')project[input.name]=value;
+    }
+    if(project.demo!==row.project.demo)delete project.checked;
+    if(project.url!==row.project.url)delete project.image;
+    return project;
+  });
+  if (!data.every(validProject)) return report('Check titles and web addresses.');
+  if (!data.length && JSON.parse(original).length && !confirm('Save an empty project list?')) return;
+  openFile.disabled = discover.disabled = form.inert = true;
+  try {
+    if (await (await file.getFile()).text() !== original) throw Error('File changed elsewhere. Reopen it before saving.');
+    const text = JSON.stringify(data, null, 2) + '\n';
+    const stream = await file.createWritable();
+    await stream.write(text);
+    await stream.close();
+    original = text;
+    Array.from(rows.children).forEach((row,i)=>row.project=data[i]);
+    dirty = false;
+    report('Saved locally. Refresh the preview to see your changes.');
+  } catch (error) { report(error.message); }
+  finally { openFile.disabled = discover.disabled = form.inert = false; }
+};
+window.onbeforeunload = event => { if (dirty) { event.preventDefault(); event.returnValue = true; } };
+</script>
+</html>

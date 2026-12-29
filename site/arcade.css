@@ -1,0 +1,78 @@
+﻿.panel[data-app="arcade"] main {
+  background:#11142c; color:#f0f1ff; padding:0;
+  container-type:inline-size; font-size:15px;
+}
+.arcade { --mint:#77ffd7; --gold:#ffca78; --pink:#ff94bb; display:flex; flex-direction:column; min-height:100%; }
+.arcade nav { display:flex; flex-wrap:wrap; gap:6px; padding:12px; background:#27294f; border-bottom:2px solid #52598a; }
+.arcade button,.arcade select {
+  color:#eef3ff; background:#343965; font:inherit; font-weight:bold; text-decoration:none;
+  border:2px solid; border-color:#6d76a8 #161831 #161831 #6d76a8; margin:0; padding:9px 12px;
+}
+.arcade nav button { flex:auto; }
+.arcade button:hover:enabled { background-color:#484f89; }
+.arcade button[aria-pressed=true],.arcade .controls button:first-child {
+  background:var(--mint); color:#10243c; border-color:white #339585 #339585 white;
+}
+.arcade button[aria-pressed=true]:hover,.arcade .controls button:first-child:hover { background-color:#a8ffeb; }
+.arcade button:disabled { cursor:default; }
+.arcade .controls button:disabled { opacity:.5; }
+.arcade .cabinet { flex:1; display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,34%); }
+.arcade .stage {
+  display:grid; place-items:center; padding:clamp(14px,3cqw,32px);
+  background:radial-gradient(#33375f 1px,transparent 1px) 0 0/16px 16px,radial-gradient(ellipse,#242454,#0c1027);
+}
+.arcade .deck { background:#1c2042; padding:clamp(16px,2cqw,26px); border-left:2px solid #444975; }
+.arcade small { font-weight:bold; letter-spacing:2px; text-transform:uppercase; color:var(--mint); }
+.arcade h1 { margin:8px 0; font-size:clamp(24px,3cqw,36px); line-height:1.1; color:var(--gold); }
+.arcade p { line-height:1.45; color:#d7dbfe; margin:10px 0 16px; }
+.arcade .stats { display:flex; gap:4px; }
+.arcade .stats span { background:#101530; color:#c0c6f5; text-align:center; padding:10px 0; flex:1; font-size:13px; }
+.arcade .stats b { color:var(--mint); font-size:15px; display:block; margin-top:4px; }
+.arcade .controls { display:flex; flex-wrap:wrap; gap:6px; margin:16px 0; }
+.arcade .controls button { flex:auto; }
+.arcade .controls label { width:100%; display:flex; align-items:center; justify-content:space-between; gap:6px; }
+.arcade select,.arcade input { width:56%; padding:6px; accent-color:var(--mint); }
+.arcade output { display:block; padding:12px; border-left:4px solid var(--gold); background:#111630; line-height:1.4; }
+.arcade output.success { color:var(--mint); border-color:var(--mint); }
+.arcade .play { width:100%; display:grid; gap:8px; }
+.arcade .play button { min-width:0; padding:0; aspect-ratio:1; line-height:1; }
+.arcade .crosses { grid-template-columns:repeat(3,1fr); max-width:min(464px,54dvh); }
+.arcade .crosses button { font-size:clamp(42px,10cqw,108px); text-shadow:4px 5px #151630; position:relative; }
+.arcade .crosses button:empty::after {content:attr(data-index); font-size:15px; color:#b3bce0; position:absolute; left:10%; top:10%; text-shadow:none; }
+.arcade [data-mark="X"] { color:var(--mint); }
+.arcade [data-mark="O"] { color:var(--pink); }
+.arcade .crosses .latest { background:#523965; }
+.arcade .crosses .winner,.arcade .crosses .hint { box-shadow:inset 0 0 0 4px var(--gold); }
+.arcade .pathfinder { grid-template-columns:repeat(14,minmax(0,1fr)); gap:2px; }
+.arcade .pathfinder button { border:0; font-size:clamp(10px,2cqw,16px); color:#fff; background:#263256; }
+.arcade .pathfinder .wall { background:#969ec8; box-shadow:inset -2px -3px #596299; }
+.arcade .pathfinder .seen { background:#306d9d; }
+.arcade .pathfinder .mud { background:#a56044; }
+.arcade .pathfinder .route { background:var(--mint); color:#0e1835; }
+.arcade .pathfinder button:is(:first-child,:last-child) { background:var(--gold); color:#161932; }
+.arcade .descent canvas { width:100%; border:2px solid #556090; }
+.arcade .coach { max-width:360px; justify-items:center; gap:24px; }
+.arcade .coach svg { width:clamp(86px,14cqw,146px); height:auto; }
+.arcade .coach b { font-size:22px; color:var(--gold); }
+.arcade .trials { display:flex; gap:3px; }
+.arcade .trials span { padding:3px 6px; background:#393959; }
+.arcade .good { color:var(--mint); }
+.arcade .bad { color:var(--pink); }
+.arcade .rewards { width:100%; }
+.arcade .rewards label { display:grid; grid-template-columns:5em 1fr 4em; gap:8px; align-items:center; }
+.arcade meter { width:100%; }
+@container (max-width:720px) {
+  .arcade .cabinet { grid-template-columns:100%; }
+  .arcade nav { padding:6px; gap:3px; }
+  .arcade nav button { font-size:12px; padding:7px 5px; }
+  .arcade .stage { padding:12px; }
+  .arcade .crosses { max-width: min(280px,40dvh); }
+  .arcade .pathfinder { gap:1px; }
+  .arcade .coach { gap:12px; }
+  .arcade .deck { padding:12px; border-left:0; }
+  .arcade .deck p { font-size:13px; margin:6px 0; }
+  .arcade .deck small { display:none; }
+  .arcade h1 { font-size:20px; margin:0; }
+  .arcade .controls { margin:8px 0; }
+  .arcade .stats span { padding:4px 0; }
+}

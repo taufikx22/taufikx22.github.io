@@ -1,0 +1,14 @@
+planning/
+node_modules/
+.env
+.env.*
+/PORTFOLIO_HANDOVER.md
+/site/assets/monitor.png
+/site/assets/monitor.webp
+/site/assets/monitor-small.webp
+/site/assets/tokyo.png
+__pycache__/
+.venv/
+Thumbs.db
+.DS_Store
+DEPLOY.md

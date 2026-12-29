@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Taufik Hussain’s personal portfolio. Power up a pixel-art CRT and explore a retro desktop.">
+  <title>TFKX22 • Taufik Hussain</title>
+  <link rel="stylesheet" href="style.css?v=15">
+  <script defer src="intro.js?v=15"></script>
+
+</head>
+<body>
+  <section id="intro" aria-label="Power on the computer">
+    <div id="scene">
+      <picture>
+        <source type="image/webp" media="(max-width:700px)" srcset="assets/office-small.webp">
+        <source type="image/webp" srcset="assets/office.webp">
+        <img src="assets/office.png" width="1672" height="941" fetchpriority="high" alt="A beige CRT computer on a warmly lit desk">
+      </picture>
+      <div id="glass">
+        <canvas width="144" height="106" aria-hidden="true"></canvas>
+        <img src="assets/tfkx22.svg" alt="TFKX22" hidden>
+      </div>
+      <button id="power" aria-label="Power on or turn brightness dial"></button>
+    </div>
+    <button id="hint"><b>●</b> Press power or turn the dial</button>
+    <button id="skip">Skip intro ↗</button>
+  </section>
+  <section id="desk" aria-label="Desktop" hidden>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <nav id="icons" aria-label="Folders"></nav>
+    <div id="pal">
+      <div id="speech" hidden></div>
+      <button id="byte" aria-label="Talk to Byte, the desktop companion" title="Byte">
+        <svg viewBox="0 0 40 40" shape-rendering="crispEdges" aria-hidden="true">
+          <path fill="#120e38" d="M18 1h5v8h10v3h4v5h3v11h-4v4h-6v6h-8v-5h-4v5h-8v-6H4v-4H0V17h3v-5h4V9h11z"/>
+          <path fill="#ffb34a" d="M18 1h5v5h-5zM1 19h3v7H1zM36 19h3v7h-3zM12 33h4v3h-4zM24 33h4v3h-4z"/>
+          <path fill="#9881ea" d="M6 13h28v16h-3v2H9v-2H6z"/>
+          <path fill="#ffe8c4" d="M6 13h3v-2h22v2h3v12h-3v2H9v-2H6z"/>
+          <path fill="#142044" d="M9 15h22v10H9z"/>
+          <g id="eyes" fill="#71ffde"><path d="M13 17h3v5h-3zM24 17h3v5h-3z"/></g>
+          <path fill="#fc7098" d="M10 22h3v2h-3zM27 22h3v2h-3z"/>
+        </svg>
+      </button>
+    </div>
+    <canvas id="saver" hidden aria-hidden="true"></canvas>
+    <template id="window">
+    <article class="panel box" role="dialog">
+      <header>
+        <span class="caption"></span>
+        <button class="min" aria-label="Minimize" title="Minimize"></button>
+        <button class="max" aria-label="Maximize" title="Maximize"></button>
+        <button class="close" aria-label="Close" title="Close (Esc)"></button>
+      </header>
+      <main></main>
+      <span class="grip" aria-hidden="true"></span>
+    </article>
+    </template>
+    <div id="notice" role="status" hidden></div>
+    <div id="context" class="box" hidden></div>
+    <nav id="menu" class="box" aria-label="Start menu" hidden><strong>TFKX22</strong></nav>
+    <footer class="box">
+      <button id="start" aria-expanded="false" aria-controls="menu"><span>▦</span> Start</button>
+      <nav id="tasks" aria-label="Open windows"></nav>
+      <button id="weather" title="Wallpaper and weather" aria-label="Wallpaper and weather">☀</button>
+      <time id="clock"></time>
+    </footer>
+  </section>
+
+  <div id="off" hidden><div><span>TFKX22</span><p role="status"></p></div></div>
+  <template id="about">
+    <div role="tablist" aria-label="About">
+      <button role="tab" id="profile-tab" aria-controls="profile" aria-selected="true">Profile</button>
+      <button role="tab" id="picks-tab" aria-controls="picks" aria-selected="false" tabindex="-1">Library</button>
+    </div>
+    <section role="tabpanel" id="profile" aria-labelledby="profile-tab" tabindex="0">
+      <div class="identity">
+        <img src="assets/profile.svg" width="192" height="192" alt="Pixel avatar wearing mint headphones against a sunset skyline">
+        <div>
+          <span class="handle">@taufikx22</span>
+          <h1>Taufik Hussain</h1>
+          <dl>
+            <dt>Degree</dt><dd>Integrated M.Tech in Artificial Intelligence</dd>
+            <dt>University</dt><dd>VIT Bhopal</dd>
+            <dt>Interests</dt><dd>Reading, writing and debugging code</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="bio">
+        <h2>More about me</h2>
+        <p>I like building software that works with messy inputs and unreliable connections.</p>
+        <p>I built this desktop to share what I’m learning about AI. In the <button class="lab-link" data-open="lab">AI Lab</button>, try drawing the same digit two different ways. Sometimes a tiny change in a pen stroke changes the computer’s guess.</p>
+        <div class="profile-links">
+          <button data-open="works">View Works →</button>
+          <button data-open="socials">Get in touch ↗</button>
+          <button data-jump="technical">Skills ↓</button>
+          <button data-jump="achievements">Hackathons ↓</button>
+        </div>
+      </div>
+      <section id="technical" tabindex="-1" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical skills</h2>
+        <div class="skill-grid"></div>
+      </section>
+      <section id="achievements" tabindex="-1" aria-label="Hackathon achievements">
+        <script type="application/json" id="profile-awards">[{"date":"December 2026","title":"HackerRank Orchestrate","note":"Built a multimodal campaign budget agent for this global AI engineering competition with 4,400+ participants.","project":"multimodal-campaign-budget-agent","linkLabel":"Campaign Budget Agent →","result":"Global Rank 333 · Top 8%"},{"date":"January 2026","title":"Innovation for Education Equity Hackathon","note":"Led my team to the national finals out of 1,893 teams with PRAGATI, an offline-first teacher training app.","project":"PRAGATI","linkLabel":"Explore PRAGATI →","result":"National finalist · Top 12"}]</script>
+      </section>
+    </section>
+    <section role="tabpanel" id="picks" aria-labelledby="picks-tab" tabindex="0" hidden>
+    </section>
+  </template>
+  <noscript>Enable JavaScript to use this desktop.</noscript>
+</body>
+</html>

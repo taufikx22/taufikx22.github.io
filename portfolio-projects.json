@@ -1,0 +1,1255 @@
+{
+  "schema_version": "1.0",
+  "owner": {
+    "name": "Taufik Hussain",
+    "github_username": "taufikx22",
+    "github_url": "https://github.com/taufikx22"
+  },
+  "snapshot_date": "2026-12-29",
+  "source_urls": [
+    "https://api.github.com/users/taufikx22/repos?per_page=100&type=owner",
+    "https://github.com/taufikx22?tab=repositories"
+  ],
+  "counts": {
+    "public_repositories": 25,
+    "owned_nonfork": 19,
+    "forks": 6,
+    "owned_project_repositories": 15,
+    "default_visible_projects": 14,
+    "featured_suggested": 6,
+    "owner_project_deployment_urls": 5
+  },
+  "rendering_rules": {
+    "source_of_truth": "projects array for cards; repository_inventory for completeness only",
+    "default_featured": "featured == true and display == true; order by sort_order",
+    "all_projects": "display == true; order by sort_order; show prototype or competition badges where useful",
+    "live_demo": "show live demo CTA only when deployment.status == page_reachable, recheck before release; otherwise retain URL privately in data and use GitHub CTA or clearly labeled deployment unavailable",
+    "work_in_progress": "hidden by default; optional explicitly labeled experiments section",
+    "forks": "do not display upstream or team forks as owner projects unless owner confirms contribution",
+    "planned_projects": "do not add future roadmap projects as implemented",
+    "claims": "do not expose limitations verbatim unless useful; use them as guardrails against unsupported assertions",
+    "assets": "README-linked candidate assets are not verified; confirm file exists, use actual screenshots, and retain attribution if needed"
+  },
+  "projects": [
+    {
+      "id": "atlasgraph",
+      "name": "AtlasGraph",
+      "repository_name": "AtlasGraph",
+      "repository_url": "https://github.com/taufikx22/AtlasGraph",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/AtlasGraph/blob/main/README.md",
+      "github_description": "Hybrid Knowledge Graph + Vector RAG workbench with shared chunk provenance, parameterized Cypher, and retrieval benchmarks.",
+      "github_primary_language": "Python",
+      "category": "AI systems",
+      "maturity": "implemented",
+      "featured": true,
+      "display": true,
+      "sort_order": 1,
+      "short_description": "Hybrid knowledge-graph and vector RAG workbench for enterprise technical documentation.",
+      "description": "An experimental retrieval system that combines graph traversal with document retrieval while preserving source-level evidence and comparing retrieval strategies.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Knowledge graphs",
+        "Vector retrieval",
+        "Cypher",
+        "Pytest"
+      ],
+      "highlights": [
+        "Hybrid retrieval and graph traversal",
+        "Shared chunk provenance and citation validation",
+        "Access-control-aware retrieval",
+        "Controlled retrieval benchmarks"
+      ],
+      "limitations": "Default committed benchmark uses synthetic documents, TF-IDF and deterministic generation. Neo4j and pgvector are optional production adapters; do not claim real enterprise usage.",
+      "deployment": {
+        "url": "https://atlasgraph-wsth.onrender.com/",
+        "status": "page_reachable",
+        "source": "GitHub repository homepage",
+        "checked_on": "2026-12-29",
+        "observations": [
+          {
+            "attempt": "initial",
+            "http_status": 200,
+            "curl_exit": 0,
+            "final_url": "https://atlasgraph-wsth.onrender.com/"
+          }
+        ],
+        "page_title": "AtlasGraph — Hybrid Knowledge Graph + Vector RAG Workbench",
+        "note": "HTTP 2xx HTML response only; functionality and authentication not tested."
+      },
+      "asset_candidates": [
+        {
+          "path": "docs/design/atlasgraph-logo.svg",
+          "source_url": "https://github.com/taufikx22/AtlasGraph/blob/main/docs/design/atlasgraph-logo.svg",
+          "type": "logo",
+          "status": "README-linked; verify file and suitability before use"
+        }
+      ],
+      "evidence_urls": [
+        "https://github.com/taufikx22/AtlasGraph/blob/main/evals/reports/latest_report.json"
+      ]
+    },
+    {
+      "id": "docufoundry",
+      "name": "DocuFoundry",
+      "repository_name": "DocuFoundry",
+      "repository_url": "https://github.com/taufikx22/DocuFoundry",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/DocuFoundry/blob/main/README.md",
+      "github_description": null,
+      "github_primary_language": "Python",
+      "category": "Backend & data",
+      "maturity": "implemented",
+      "featured": true,
+      "display": true,
+      "sort_order": 2,
+      "short_description": "Document intelligence platform that ingests, extracts, validates and reviews structured information from PDF and image documents.",
+      "description": "A pipeline with durable ingestion and processing jobs, document deduplication, region-level evidence, schema validation and a human review queue.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "PyMuPDF",
+        "SQLite",
+        "SQLAlchemy",
+        "OCR"
+      ],
+      "highlights": [
+        "SHA-256 deduplication",
+        "Durable background processing",
+        "Field extraction and evidence bounding boxes",
+        "Validation and human review",
+        "SQL analytics"
+      ],
+      "limitations": "Optional OCR, VLM, PostgreSQL and S3/MinIO adapters are distinct from the default path. Benchmark is synthetic, not measured real-world multimodal accuracy.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [],
+      "evidence_urls": [
+        "https://github.com/taufikx22/DocuFoundry/blob/main/evaluation/reports/benchmark_report.md"
+      ]
+    },
+    {
+      "id": "flam-project",
+      "name": "PULSE60",
+      "repository_name": "flam-project",
+      "repository_url": "https://github.com/taufikx22/flam-project",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/flam-project/blob/main/README.md",
+      "github_description": null,
+      "github_primary_language": "TypeScript",
+      "category": "Frontend & real-time systems",
+      "maturity": "implemented",
+      "featured": false,
+      "display": true,
+      "sort_order": 9,
+      "short_description": "High-performance real-time telemetry dashboard with streaming charts, data virtualization and a dedicated worker.",
+      "description": "A TypeScript dashboard designed around efficient chart rendering, a bounded stream buffer, data aggregation and a responsive real-time interface.",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Canvas",
+        "SVG",
+        "Web Workers",
+        "SSE"
+      ],
+      "highlights": [
+        "Real-time charting and streaming updates",
+        "Ring-buffer storage and downsampling",
+        "Virtualized tabular data",
+        "Web Worker data processing"
+      ],
+      "limitations": "Input telemetry is simulated and login uses demo profiles. Any frame rate, throughput or bundle size is repository-reported unless remeasured; do not call it production authentication.",
+      "deployment": {
+        "url": "https://flam-project-mocha.vercel.app/login",
+        "status": "page_reachable",
+        "source": "GitHub repository homepage",
+        "checked_on": "2026-12-29",
+        "observations": [
+          {
+            "attempt": "initial",
+            "http_status": 200,
+            "curl_exit": 0,
+            "final_url": "https://flam-project-mocha.vercel.app/login"
+          }
+        ],
+        "page_title": "PULSE60 • Ultra-Performance Real-Time Telemetry Platform (10k+ Pts @ 60 FPS)",
+        "note": "HTTP 2xx HTML response only; functionality and authentication not tested."
+      },
+      "asset_candidates": [
+        {
+          "path": "public/dashboard_preview.png",
+          "source_url": "https://github.com/taufikx22/flam-project/blob/main/public/dashboard_preview.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        }
+      ],
+      "evidence_urls": []
+    },
+    {
+      "id": "marketpulse",
+      "name": "MarketPulse",
+      "repository_name": "MarketPulse",
+      "repository_url": "https://github.com/taufikx22/MarketPulse",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/MarketPulse/blob/main/README.md",
+      "github_description": null,
+      "github_primary_language": "Python",
+      "category": "Analytics & data",
+      "maturity": "implemented",
+      "featured": true,
+      "display": true,
+      "sort_order": 4,
+      "short_description": "Consumer and e-commerce intelligence platform for ingesting, analyzing and visualizing customer feedback.",
+      "description": "Combines review ingestion, data cleaning, sentiment and theme enrichment, statistical anomaly detection and a dashboard for investigating issues with evidence.",
+      "technologies": [
+        "Python",
+        "Next.js",
+        "SQLAlchemy",
+        "PostgreSQL",
+        "SQLite",
+        "ChromaDB",
+        "Docker"
+      ],
+      "highlights": [
+        "Multi-source review ingestion",
+        "Cleaned and deduplicated records",
+        "Sentiment and theme analysis",
+        "Anomaly detection with review evidence",
+        "Dashboard and SQL-backed persistence"
+      ],
+      "limitations": "Repository documents tests and ingestion adapters; do not equate the prototype with a deployed production-grade data platform.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [],
+      "evidence_urls": []
+    },
+    {
+      "id": "pragati",
+      "name": "PRAGATI",
+      "repository_name": "PRAGATI",
+      "repository_url": "https://github.com/taufikx22/PRAGATI",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/PRAGATI/blob/main/README.md",
+      "github_description": null,
+      "github_primary_language": "JavaScript",
+      "category": "AI systems / product",
+      "maturity": "prototype",
+      "featured": true,
+      "display": true,
+      "sort_order": 5,
+      "short_description": "Offline-first teacher-training PWA that turns educational material into accessible, personalized microlearning modules.",
+      "description": "Designed for educators in low-connectivity environments, combining a progressive web application with local-model-assisted educational content and a teacher-training workflow.",
+      "technologies": [
+        "React",
+        "PWA",
+        "FastAPI",
+        "ChromaDB",
+        "Ollama",
+        "Ministral"
+      ],
+      "highlights": [
+        "Service worker caching and background sync",
+        "Learning modules and dashboard",
+        "Local LLM-assisted content",
+        "Retrieval from training materials"
+      ],
+      "limitations": "README identifies vernacular translation as disabled/in testing and upload UI as upcoming. Describe these as planned/experimental, not fully available features. Hackathon result is user-reported separately.",
+      "deployment": {
+        "url": "https://pragati-prototype.vercel.app/",
+        "status": "page_reachable",
+        "source": "GitHub repository homepage",
+        "checked_on": "2026-12-29",
+        "observations": [
+          {
+            "attempt": "initial",
+            "http_status": 200,
+            "curl_exit": 0,
+            "final_url": "https://pragati-prototype.vercel.app/"
+          }
+        ],
+        "page_title": "PRAGATI - Teacher Training Platform",
+        "note": "HTTP 2xx HTML response only; functionality and authentication not tested."
+      },
+      "asset_candidates": [],
+      "evidence_urls": []
+    },
+    {
+      "id": "winsock-threadpool-server",
+      "name": "Winsock ThreadPool Server",
+      "repository_name": "Winsock-ThreadPool-Server",
+      "repository_url": "https://github.com/taufikx22/Winsock-ThreadPool-Server",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/Winsock-ThreadPool-Server/blob/main/README.md",
+      "github_description": null,
+      "github_primary_language": "C++",
+      "category": "Systems & networking",
+      "maturity": "implemented",
+      "featured": true,
+      "display": true,
+      "sort_order": 6,
+      "short_description": "Multithreaded TCP server in modern C++ with pooled workers, synchronized queues and pluggable request handlers.",
+      "description": "Windows networking project demonstrating socket lifecycle management, concurrency, safe queueing and HTTP/echo request strategies.",
+      "technologies": [
+        "C++17",
+        "Winsock2",
+        "Threads",
+        "RAII",
+        "Condition variables",
+        "GoogleTest"
+      ],
+      "highlights": [
+        "Fixed thread pool",
+        "Synchronized job queue",
+        "Socket/resource lifecycle management",
+        "HTTP and echo strategies",
+        "Tests and load client"
+      ],
+      "limitations": "Windows-specific implementation; no independently reproduced throughput or cross-platform claim.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [],
+      "evidence_urls": []
+    },
+    {
+      "id": "driftguard",
+      "name": "DriftGuard",
+      "repository_name": "DriftGuard",
+      "repository_url": "https://github.com/taufikx22/DriftGuard",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/DriftGuard/blob/main/README.md",
+      "github_description": "AI regression detection and CI/CD release-gating workbench with statistical slice testing, live LLM evaluation, and auditable PASS/WARN/BLOCK verdicts.",
+      "github_primary_language": "Python",
+      "category": "AI reliability / MLOps",
+      "maturity": "implemented",
+      "featured": false,
+      "display": true,
+      "sort_order": 7,
+      "short_description": "AI regression detection and release-gating workbench that compares model versions and produces auditable verdicts.",
+      "description": "Evaluates baseline and candidate model behavior across test cases and slices, applies statistical checks and exposes release decisions with supporting evidence.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "React",
+        "SQLAlchemy",
+        "PostgreSQL",
+        "Prometheus",
+        "Grafana"
+      ],
+      "highlights": [
+        "Baseline/candidate comparisons",
+        "Statistical slice testing",
+        "PASS/WARN/BLOCK release gates",
+        "Regression and contamination checks",
+        "Audit trail and monitoring"
+      ],
+      "limitations": "Controlled offline fault suite and separately documented live LLM smoke run; not a verified customer deployment.",
+      "deployment": {
+        "url": "https://driftguard-p3ab.onrender.com/",
+        "status": "listed_http_error",
+        "source": "GitHub repository homepage and README",
+        "checked_on": "2026-12-29",
+        "observations": [
+          {
+            "attempt": "initial",
+            "http_status": 502,
+            "curl_exit": 0,
+            "final_url": "https://driftguard-p3ab.onrender.com/"
+          },
+          {
+            "attempt": "retry",
+            "http_status": 502,
+            "curl_exit": 0,
+            "final_url": "https://driftguard-p3ab.onrender.com/"
+          }
+        ],
+        "page_title": null,
+        "note": "Endpoint listed; availability not confirmed. Recheck before enabling a Live Demo button."
+      },
+      "asset_candidates": [
+        {
+          "path": "docs/screenshots/release-gate-ui.png",
+          "source_url": "https://github.com/taufikx22/DriftGuard/blob/main/docs/screenshots/release-gate-ui.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/screenshots/live-verification-receipt.png",
+          "source_url": "https://github.com/taufikx22/DriftGuard/blob/main/docs/screenshots/live-verification-receipt.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/assets/driftguard-logo-badge.svg",
+          "source_url": "https://github.com/taufikx22/DriftGuard/blob/main/docs/assets/driftguard-logo-badge.svg",
+          "type": "logo",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/screenshots/slice-regressions.png",
+          "source_url": "https://github.com/taufikx22/DriftGuard/blob/main/docs/screenshots/slice-regressions.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/screenshots/case-evidence.png",
+          "source_url": "https://github.com/taufikx22/DriftGuard/blob/main/docs/screenshots/case-evidence.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/screenshots/incidents-loop.png",
+          "source_url": "https://github.com/taufikx22/DriftGuard/blob/main/docs/screenshots/incidents-loop.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/screenshots/judge-and-data-qa.png",
+          "source_url": "https://github.com/taufikx22/DriftGuard/blob/main/docs/screenshots/judge-and-data-qa.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        }
+      ],
+      "evidence_urls": [
+        "https://github.com/taufikx22/DriftGuard/blob/main/reports/benchmark_summary.json"
+      ]
+    },
+    {
+      "id": "tracesleuth",
+      "name": "TraceSleuth",
+      "repository_name": "TraceSleuth",
+      "repository_url": "https://github.com/taufikx22/TraceSleuth",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/TraceSleuth/blob/main/README.md",
+      "github_description": "AI pipeline failure forensics built with FastAPI & OpenTelemetry. Isolates root-cause spans behind HTTP 200 semantic failures, runs counterfactual replays, generates grounded LLM explanations (NVIDIA/Groq), and exports CI regression tests.",
+      "github_primary_language": "Python",
+      "category": "AI reliability / observability",
+      "maturity": "implemented",
+      "featured": false,
+      "display": true,
+      "sort_order": 8,
+      "short_description": "AI pipeline failure-forensics platform that inspects execution traces, identifies suspicious spans and replays incidents.",
+      "description": "Uses application telemetry and a failure taxonomy to investigate semantic failures, support counterfactual replay and export regression tests.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "OpenTelemetry",
+        "SQLAlchemy",
+        "Docker",
+        "Pytest"
+      ],
+      "highlights": [
+        "Span-tree inspection",
+        "Failure taxonomy and suspicious-span detection",
+        "Counterfactual replay",
+        "Redaction and regression export",
+        "Optional grounded LLM explanations"
+      ],
+      "limitations": "Controlled/demo pipeline. README test counts are repository-reported; no claim of production incident coverage.",
+      "deployment": {
+        "url": "https://tracesleuth.onrender.com",
+        "status": "listed_timeout",
+        "source": "GitHub repository homepage",
+        "checked_on": "2026-12-29",
+        "observations": [
+          {
+            "attempt": "initial",
+            "http_status": null,
+            "curl_exit": 28,
+            "final_url": "https://tracesleuth.onrender.com/"
+          },
+          {
+            "attempt": "retry",
+            "http_status": null,
+            "curl_exit": 28,
+            "final_url": "https://tracesleuth.onrender.com/"
+          }
+        ],
+        "page_title": null,
+        "note": "Endpoint listed; availability not confirmed. Recheck before enabling a Live Demo button."
+      },
+      "asset_candidates": [
+        {
+          "path": "docs/assets/screenshot-workbench.png",
+          "source_url": "https://github.com/taufikx22/TraceSleuth/blob/main/docs/assets/screenshot-workbench.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/assets/screenshot-brief-modal.png",
+          "source_url": "https://github.com/taufikx22/TraceSleuth/blob/main/docs/assets/screenshot-brief-modal.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/assets/screenshot-guided-demo.png",
+          "source_url": "https://github.com/taufikx22/TraceSleuth/blob/main/docs/assets/screenshot-guided-demo.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/assets/screenshot-incident-detail.png",
+          "source_url": "https://github.com/taufikx22/TraceSleuth/blob/main/docs/assets/screenshot-incident-detail.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/assets/screenshot-slo-analytics.png",
+          "source_url": "https://github.com/taufikx22/TraceSleuth/blob/main/docs/assets/screenshot-slo-analytics.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "docs/assets/tracesleuth-logo-badge.svg",
+          "source_url": "https://github.com/taufikx22/TraceSleuth/blob/main/docs/assets/tracesleuth-logo-badge.svg",
+          "type": "logo",
+          "status": "README-linked; verify file and suitability before use"
+        }
+      ],
+      "evidence_urls": []
+    },
+    {
+      "id": "multimodal-campaign-budget-agent",
+      "name": "Campaign Budget Agent",
+      "repository_name": "multimodal-campaign-budget-agent",
+      "repository_url": "https://github.com/taufikx22/multimodal-campaign-budget-agent",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/multimodal-campaign-budget-agent/blob/main/README.md",
+      "github_description": "Evidence-grounded multimodal AI agent for marketing budget allocation, A/B analysis, and creative review with PyAV video inspection and deterministic auditing.",
+      "github_primary_language": "Python",
+      "category": "AI agents / analytics",
+      "maturity": "competition",
+      "featured": true,
+      "display": true,
+      "sort_order": 3,
+      "short_description": "Evidence-grounded multimodal agent for marketing budget allocation, A/B comparison and creative analysis.",
+      "description": "Processes constrained campaign requests over historical SQLite evidence and image/video assets, generating structured plans with tool provenance and an independent deterministic audit.",
+      "technologies": [
+        "Python",
+        "SQLite",
+        "PyAV",
+        "Pandas",
+        "LLM orchestration",
+        "Pytest"
+      ],
+      "highlights": [
+        "Temporal evidence retrieval",
+        "Budget and decision constraints",
+        "Multimodal creative inspection",
+        "Atomic checkpoints",
+        "Independent output validation"
+      ],
+      "limitations": "Competition prototype from HackerRank Orchestrate, December 2026. 500 exported cases and deterministic validation are not 500 semantically correct decisions. User reports rank 333, approximately top 8%, score 73.1/100; publish only if the owner approves and can support it.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [],
+      "evidence_urls": []
+    },
+    {
+      "id": "lumendocs",
+      "name": "LumenDocs",
+      "repository_name": "LumenDocs",
+      "repository_url": "https://github.com/taufikx22/LumenDocs",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/LumenDocs/blob/main/README.md",
+      "github_description": "A local-first document chat app for querying PDF, DOCX, HTML, and TXT files with local GGUF, Ollama, LM Studio, or hosted AI models. Built with Next.js, FastAPI, and SQLite.",
+      "github_primary_language": "Python",
+      "category": "Full-stack AI",
+      "maturity": "implemented",
+      "featured": false,
+      "display": true,
+      "sort_order": 10,
+      "short_description": "Local-first document chat workspace supporting local and hosted language models with passage-level source excerpts.",
+      "description": "Full-stack document assistant with persistent conversations, document attachments, interchangeable model providers and local lexical document retrieval.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "FastAPI",
+        "Python",
+        "SQLite",
+        "FTS5",
+        "BM25"
+      ],
+      "highlights": [
+        "PDF/DOCX/HTML/TXT input",
+        "Model switching and provider registry",
+        "Local conversation persistence",
+        "Passage retrieval and source excerpts",
+        "Local GGUF/Ollama/LM Studio support"
+      ],
+      "limitations": "Current canonical default is lexical FTS5/BM25 retrieval; older vector experiments are distinct. Render deployment instructions are not proof of a published deployment.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [
+        {
+          "path": "docs/workspace.png",
+          "source_url": "https://github.com/taufikx22/LumenDocs/blob/main/docs/workspace.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        }
+      ],
+      "evidence_urls": []
+    },
+    {
+      "id": "verdictlab",
+      "name": "VerdictLab",
+      "repository_name": "VerdictLab",
+      "repository_url": "https://github.com/taufikx22/VerdictLab",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/VerdictLab/blob/main/README.md",
+      "github_description": null,
+      "github_primary_language": "Python",
+      "category": "ML evaluation & statistics",
+      "maturity": "implemented",
+      "featured": false,
+      "display": true,
+      "sort_order": 11,
+      "short_description": "Evaluation workbench that measures automated LLM judge agreement, bias, calibration and uncertainty.",
+      "description": "Analyzes agreement and systematic judge behavior, compares calibration/cascade strategies and gates releases using reproducible evaluation evidence.",
+      "technologies": [
+        "Python",
+        "NumPy",
+        "SciPy",
+        "scikit-learn",
+        "pandas",
+        "Pytest"
+      ],
+      "highlights": [
+        "Judge agreement and bias analysis",
+        "Out-of-sample calibration",
+        "Bootstrap uncertainty",
+        "Ensemble/abstention experiments",
+        "Release gate and provenance"
+      ],
+      "limitations": "Default experiment uses synthetic benchmark items and simulated judges; human CSV/live-provider adapters do not constitute a human validation study.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [],
+      "evidence_urls": [
+        "https://github.com/taufikx22/VerdictLab/blob/main/artifacts/EVAL_REPORT.md"
+      ]
+    },
+    {
+      "id": "verihealth-ai",
+      "name": "VeriHealth AI",
+      "repository_name": "verihealth-ai",
+      "repository_url": "https://github.com/taufikx22/verihealth-ai",
+      "default_branch": "master",
+      "readme_url": null,
+      "github_description": null,
+      "github_primary_language": "TypeScript",
+      "category": "AI agents / data quality",
+      "maturity": "prototype",
+      "featured": false,
+      "display": true,
+      "sort_order": 12,
+      "short_description": "Multi-agent provider-data validation prototype for extracting, checking and reviewing healthcare provider records.",
+      "description": "Uses agent-based validation, PDF parsing and a review workflow to identify inconsistencies and support inspection of structured provider information.",
+      "technologies": [
+        "Python",
+        "CrewAI",
+        "FastAPI",
+        "Ollama",
+        "PyPDF2",
+        "Next.js"
+      ],
+      "highlights": [
+        "Document and provider-data intake",
+        "Agent-based validation/enrichment",
+        "NPI lookup",
+        "Batch review interface"
+      ],
+      "limitations": "No README/test suite found in the GitHub audit. Maps verification contains a hard-coded placeholder; do not claim end-to-end verified provider validation or healthcare authority.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [],
+      "evidence_urls": []
+    },
+    {
+      "id": "image-deblurring",
+      "name": "ResDeblurNet — Image Deblurring",
+      "repository_name": "Image_Deblurring",
+      "repository_url": "https://github.com/taufikx22/Image_Deblurring",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/Image_Deblurring/blob/main/README.md",
+      "github_description": null,
+      "github_primary_language": "Jupyter Notebook",
+      "category": "Computer vision / deep learning",
+      "maturity": "prototype",
+      "featured": false,
+      "display": true,
+      "sort_order": 13,
+      "short_description": "PyTorch image-restoration model using a residual encoder-decoder network with channel attention and skip connections.",
+      "description": "Implements an image-deblurring architecture and training/inference workflow, combining pixel, structural and perceptual reconstruction losses.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "Computer vision",
+        "CNNs",
+        "SSIM",
+        "Jupyter"
+      ],
+      "highlights": [
+        "Residual learning",
+        "Squeeze-and-excitation attention",
+        "Encoder-decoder skip connections",
+        "Training and inference workflow",
+        "PSNR/SSIM evaluation methodology"
+      ],
+      "limitations": "No committed measured PSNR/SSIM results were found in the audit; do not invent accuracy or describe it as a deployed model.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [],
+      "evidence_urls": []
+    },
+    {
+      "id": "todo",
+      "name": "The Reading Nook",
+      "repository_name": "TODO",
+      "repository_url": "https://github.com/taufikx22/TODO",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/TODO/blob/main/README.md",
+      "github_description": null,
+      "github_primary_language": "JavaScript",
+      "category": "Full-stack / UI",
+      "maturity": "implemented",
+      "featured": false,
+      "display": true,
+      "sort_order": 14,
+      "short_description": "Literary-themed personal library and task organization app with a custom bookshelf interface and editable notes.",
+      "description": "A small full-stack React application that represents tasks as books, allows organization and editing, and persists data through a local Express API.",
+      "technologies": [
+        "React",
+        "Vite",
+        "Express",
+        "JavaScript",
+        "REST",
+        "JSON"
+      ],
+      "highlights": [
+        "Custom bookshelf/spine interface",
+        "Book/task editing and organization",
+        "Editable notes",
+        "Simple JSON-backed persistence"
+      ],
+      "limitations": "Single-user-style flat-file persistence; describe as a UI/full-stack project, not an enterprise backend.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [
+        {
+          "path": "documentation/screenshots/landing_page.jpg",
+          "source_url": "https://github.com/taufikx22/TODO/blob/main/documentation/screenshots/landing_page.jpg",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "documentation/screenshots/sticky_note_view.jpg",
+          "source_url": "https://github.com/taufikx22/TODO/blob/main/documentation/screenshots/sticky_note_view.jpg",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "documentation/screenshots/adding_book.jpg",
+          "source_url": "https://github.com/taufikx22/TODO/blob/main/documentation/screenshots/adding_book.jpg",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "documentation/screenshots/edit_details.jpg",
+          "source_url": "https://github.com/taufikx22/TODO/blob/main/documentation/screenshots/edit_details.jpg",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        },
+        {
+          "path": "documentation/screenshots/book_notes_updates.png",
+          "source_url": "https://github.com/taufikx22/TODO/blob/main/documentation/screenshots/book_notes_updates.png",
+          "type": "screenshot_candidate",
+          "status": "README-linked; verify file and suitability before use"
+        }
+      ],
+      "evidence_urls": []
+    },
+    {
+      "id": "rag-from-scratch",
+      "name": "RAG from Scratch",
+      "repository_name": "rag-from-scratch",
+      "repository_url": "https://github.com/taufikx22/rag-from-scratch",
+      "default_branch": "main",
+      "readme_url": "https://github.com/taufikx22/rag-from-scratch/blob/main/README.md",
+      "github_description": null,
+      "github_primary_language": "Python",
+      "category": "AI retrieval / learning",
+      "maturity": "work_in_progress",
+      "featured": false,
+      "display": false,
+      "sort_order": 15,
+      "short_description": "Modular exploration of document parsing, chunking, embeddings and vector retrieval.",
+      "description": "An earlier learning/research repository for experimenting with interchangeable components in retrieval-augmented generation.",
+      "technologies": [
+        "Python",
+        "RAG",
+        "ChromaDB",
+        "Qdrant",
+        "Embeddings"
+      ],
+      "highlights": [
+        "Document processor abstraction",
+        "Chunking experiments",
+        "Embedding and vector-store adapters"
+      ],
+      "limitations": "README explicitly says WORK UNDER PROGRESS. Overlaps mature LumenDocs work; default to hidden or a clearly labeled experiments section.",
+      "deployment": {
+        "url": null,
+        "status": "not_listed",
+        "source": null,
+        "note": "No public deployment URL found in GitHub homepage or inspected README."
+      },
+      "asset_candidates": [],
+      "evidence_urls": []
+    }
+  ],
+  "repository_inventory": [
+    {
+      "repository_name": "22MIM10040",
+      "title": "Technical assessment — notification proxy and scheduling exercises",
+      "repository_url": "https://github.com/taufikx22/22MIM10040",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "technical_assessment",
+      "description": "FastAPI notification proxy, priority sorting, logging and vehicle scheduling/design exercises; not a standalone deployed product.",
+      "display": false,
+      "readme_url": null,
+      "deployment": null
+    },
+    {
+      "repository_name": "AtlasGraph",
+      "title": "AtlasGraph",
+      "repository_url": "https://github.com/taufikx22/AtlasGraph",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": "Hybrid Knowledge Graph + Vector RAG workbench with shared chunk provenance, parameterized Cypher, and retrieval benchmarks.",
+      "github_homepage": "https://atlasgraph-wsth.onrender.com/",
+      "classification": "portfolio_project",
+      "description": "Hybrid knowledge-graph and vector RAG workbench for enterprise technical documentation.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/AtlasGraph/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "be-more-agent",
+      "title": "be-more-agent",
+      "repository_url": "https://github.com/taufikx22/be-more-agent",
+      "default_branch": "main",
+      "fork": true,
+      "github_primary_language": null,
+      "github_description": "Local AI Agent running on Raspberry Pi",
+      "github_homepage": "https://youtu.be/l5ggH-YhuAw",
+      "classification": "upstream_fork",
+      "description": "Upstream local Raspberry Pi AI assistant fork; individual contribution unverified.",
+      "display": false,
+      "readme_url": null,
+      "deployment": null
+    },
+    {
+      "repository_name": "DocuFoundry",
+      "title": "DocuFoundry",
+      "repository_url": "https://github.com/taufikx22/DocuFoundry",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "Document intelligence platform that ingests, extracts, validates and reviews structured information from PDF and image documents.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/DocuFoundry/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "DriftGuard",
+      "title": "DriftGuard",
+      "repository_url": "https://github.com/taufikx22/DriftGuard",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": "AI regression detection and CI/CD release-gating workbench with statistical slice testing, live LLM evaluation, and auditable PASS/WARN/BLOCK verdicts.",
+      "github_homepage": "https://driftguard-p3ab.onrender.com/",
+      "classification": "portfolio_project",
+      "description": "AI regression detection and release-gating workbench that compares model versions and produces auditable verdicts.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/DriftGuard/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "flam-project",
+      "title": "PULSE60",
+      "repository_url": "https://github.com/taufikx22/flam-project",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "TypeScript",
+      "github_description": null,
+      "github_homepage": "https://flam-project-mocha.vercel.app/login",
+      "classification": "portfolio_project",
+      "description": "High-performance real-time telemetry dashboard with streaming charts, data virtualization and a dedicated worker.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/flam-project/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "gramin-mitra",
+      "title": "GraminMitra",
+      "repository_url": "https://github.com/taufikx22/gramin-mitra",
+      "default_branch": "main",
+      "fork": true,
+      "github_primary_language": "JavaScript",
+      "github_description": null,
+      "github_homepage": "https://gramin-mitra-client.vercel.app/",
+      "classification": "team_contribution_unverified",
+      "description": "Rural employment platform for job discovery and inclusion in low-connectivity environments. Fork; confirm Taufik's contribution before displaying.",
+      "display": false,
+      "readme_url": "https://github.com/taufikx22/gramin-mitra/blob/main/README.md",
+      "deployment": {
+        "url": "https://gramin-mitra-client.vercel.app/",
+        "status": "page_reachable",
+        "source": "GitHub repository homepage and README",
+        "checked_on": "2026-12-29",
+        "observations": [
+          {
+            "attempt": "initial",
+            "http_status": 200,
+            "curl_exit": 0,
+            "final_url": "https://gramin-mitra-client.vercel.app/"
+          }
+        ],
+        "page_title": "GraminMitra",
+        "note": "HTTP 2xx HTML response only; functionality and authentication not tested."
+      }
+    },
+    {
+      "repository_name": "Image_Deblurring",
+      "title": "ResDeblurNet — Image Deblurring",
+      "repository_url": "https://github.com/taufikx22/Image_Deblurring",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Jupyter Notebook",
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "PyTorch image-restoration model using a residual encoder-decoder network with channel attention and skip connections.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/Image_Deblurring/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "LangGraph-Course-freeCodeCamp",
+      "title": "LangGraph course",
+      "repository_url": "https://github.com/taufikx22/LangGraph-Course-freeCodeCamp",
+      "default_branch": "main",
+      "fork": true,
+      "github_primary_language": null,
+      "github_description": "Repository for all of the code that was written for the FreeCodeCamp Course and the answers for all of the exercises.",
+      "github_homepage": null,
+      "classification": "course_fork",
+      "description": "Course code and exercise material; not an original portfolio project.",
+      "display": false,
+      "readme_url": null,
+      "deployment": null
+    },
+    {
+      "repository_name": "LumenDocs",
+      "title": "LumenDocs",
+      "repository_url": "https://github.com/taufikx22/LumenDocs",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": "A local-first document chat app for querying PDF, DOCX, HTML, and TXT files with local GGUF, Ollama, LM Studio, or hosted AI models. Built with Next.js, FastAPI, and SQLite.",
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "Local-first document chat workspace supporting local and hosted language models with passage-level source excerpts.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/LumenDocs/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "MarketPulse",
+      "title": "MarketPulse",
+      "repository_url": "https://github.com/taufikx22/MarketPulse",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "Consumer and e-commerce intelligence platform for ingesting, analyzing and visualizing customer feedback.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/MarketPulse/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "multimodal-campaign-budget-agent",
+      "title": "Campaign Budget Agent",
+      "repository_url": "https://github.com/taufikx22/multimodal-campaign-budget-agent",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": "Evidence-grounded multimodal AI agent for marketing budget allocation, A/B analysis, and creative review with PyAV video inspection and deterministic auditing.",
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "Evidence-grounded multimodal agent for marketing budget allocation, A/B comparison and creative analysis.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/multimodal-campaign-budget-agent/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "NutriVista",
+      "title": "NutriVista",
+      "repository_url": "https://github.com/taufikx22/NutriVista",
+      "default_branch": "main",
+      "fork": true,
+      "github_primary_language": null,
+      "github_description": null,
+      "github_homepage": "https://nutrivista-frontend.onrender.com/",
+      "classification": "team_contribution_unverified",
+      "description": "Food-service platform with AI-assisted meal selection. Fork; confirm Taufik's contribution before displaying.",
+      "display": false,
+      "readme_url": "https://github.com/taufikx22/NutriVista/blob/main/README.md",
+      "deployment": {
+        "url": "https://nutrivista-frontend.onrender.com/",
+        "status": "page_reachable",
+        "source": "GitHub repository homepage and README",
+        "checked_on": "2026-12-29",
+        "observations": [
+          {
+            "attempt": "initial",
+            "http_status": 200,
+            "curl_exit": 0,
+            "final_url": "https://nutrivista-frontend.onrender.com/"
+          }
+        ],
+        "page_title": "NutriVista",
+        "note": "HTTP 2xx HTML response only; functionality and authentication not tested."
+      }
+    },
+    {
+      "repository_name": "OmniRoute",
+      "title": "OmniRoute",
+      "repository_url": "https://github.com/taufikx22/OmniRoute",
+      "default_branch": "release/v3.8.49",
+      "fork": true,
+      "github_primary_language": null,
+      "github_description": "Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 500+ models — Kimi, Claude, GPT, OpenAI, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 500+ contributors",
+      "github_homepage": "https://omniroute.online",
+      "classification": "upstream_fork",
+      "description": "Upstream multi-provider AI gateway; homepage belongs to upstream project, not evidence of owner's deployment.",
+      "display": false,
+      "readme_url": null,
+      "deployment": null
+    },
+    {
+      "repository_name": "PRAGATI",
+      "title": "PRAGATI",
+      "repository_url": "https://github.com/taufikx22/PRAGATI",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "JavaScript",
+      "github_description": null,
+      "github_homepage": "https://pragati-prototype.vercel.app/",
+      "classification": "portfolio_project",
+      "description": "Offline-first teacher-training PWA that turns educational material into accessible, personalized microlearning modules.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/PRAGATI/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "rag-from-scratch",
+      "title": "RAG from Scratch",
+      "repository_url": "https://github.com/taufikx22/rag-from-scratch",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "Modular exploration of document parsing, chunking, embeddings and vector retrieval.",
+      "display": false,
+      "readme_url": "https://github.com/taufikx22/rag-from-scratch/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "taufikx22",
+      "title": "GitHub profile README",
+      "repository_url": "https://github.com/taufikx22/taufikx22",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": null,
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "profile",
+      "description": "Profile assets and external links, not a standalone project.",
+      "display": false,
+      "readme_url": "https://github.com/taufikx22/taufikx22/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "taufikx22.github.io",
+      "title": "GitHub Pages site configuration",
+      "repository_url": "https://github.com/taufikx22/taufikx22.github.io",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": null,
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "site_config",
+      "description": "CNAME/README configuration; not a substantive project source.",
+      "display": false,
+      "readme_url": "https://github.com/taufikx22/taufikx22.github.io/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "TODO",
+      "title": "The Reading Nook",
+      "repository_url": "https://github.com/taufikx22/TODO",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "JavaScript",
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "Literary-themed personal library and task organization app with a custom bookshelf interface and editable notes.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/TODO/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "TraceSleuth",
+      "title": "TraceSleuth",
+      "repository_url": "https://github.com/taufikx22/TraceSleuth",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": "AI pipeline failure forensics built with FastAPI & OpenTelemetry. Isolates root-cause spans behind HTTP 200 semantic failures, runs counterfactual replays, generates grounded LLM explanations (NVIDIA/Groq), and exports CI regression tests.",
+      "github_homepage": "https://tracesleuth.onrender.com",
+      "classification": "portfolio_project",
+      "description": "AI pipeline failure-forensics platform that inspects execution traces, identifies suspicious spans and replays incidents.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/TraceSleuth/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "Unlimited-SVG",
+      "title": "Unlimited-SVG",
+      "repository_url": "https://github.com/taufikx22/Unlimited-SVG",
+      "default_branch": "main",
+      "fork": true,
+      "github_primary_language": null,
+      "github_description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "github_homepage": null,
+      "classification": "upstream_fork",
+      "description": "Upstream SVG research project; personal contribution unverified.",
+      "display": false,
+      "readme_url": null,
+      "deployment": null
+    },
+    {
+      "repository_name": "Urban-Intelligence-Platform",
+      "title": "Urban Intelligence Platform",
+      "repository_url": "https://github.com/taufikx22/Urban-Intelligence-Platform",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": null,
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "empty",
+      "description": "Empty repository; do not classify as implemented.",
+      "display": false,
+      "readme_url": null,
+      "deployment": null
+    },
+    {
+      "repository_name": "VerdictLab",
+      "title": "VerdictLab",
+      "repository_url": "https://github.com/taufikx22/VerdictLab",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "Python",
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "Evaluation workbench that measures automated LLM judge agreement, bias, calibration and uncertainty.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/VerdictLab/blob/main/README.md",
+      "deployment": null
+    },
+    {
+      "repository_name": "verihealth-ai",
+      "title": "VeriHealth AI",
+      "repository_url": "https://github.com/taufikx22/verihealth-ai",
+      "default_branch": "master",
+      "fork": false,
+      "github_primary_language": "TypeScript",
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "Multi-agent provider-data validation prototype for extracting, checking and reviewing healthcare provider records.",
+      "display": true,
+      "readme_url": null,
+      "deployment": null
+    },
+    {
+      "repository_name": "Winsock-ThreadPool-Server",
+      "title": "Winsock ThreadPool Server",
+      "repository_url": "https://github.com/taufikx22/Winsock-ThreadPool-Server",
+      "default_branch": "main",
+      "fork": false,
+      "github_primary_language": "C++",
+      "github_description": null,
+      "github_homepage": null,
+      "classification": "portfolio_project",
+      "description": "Multithreaded TCP server in modern C++ with pooled workers, synchronized queues and pluggable request handlers.",
+      "display": true,
+      "readme_url": "https://github.com/taufikx22/Winsock-ThreadPool-Server/blob/main/README.md",
+      "deployment": null
+    }
+  ]
+}

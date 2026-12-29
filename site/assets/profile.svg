@@ -1,0 +1,38 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" shape-rendering="crispEdges">
+  <title>Pixel avatar with mint headphones against a sunset skyline</title>
+  <path fill="#48419c" d="M0 0h48v48H0z"/>
+  <path fill="#7752b7" d="M0 8h48v32H0z"/>
+  <path fill="#b763b3" d="M0 14h48v26H0z"/>
+  <path fill="#f58087" d="M0 19h48v23H0z"/>
+  <path fill="#ffb77c" d="M0 24h48v16H0z"/>
+  <path fill="#ffe394" d="M38 13h5v1h2v2h1v5h-1v2h-2v1h-5v-1h-2v-2h-1v-5h1v-2h2z"/>
+  <path fill="#fff2c2" d="M5 4h1v3H5zM4 5h3v1H4zM41 6h1v3h-1zM40 7h3v1h-3zM33 3h1v1h-1zM2 12h1v1H2zM11 3h1v1h-1z"/>
+  <path fill="#ff9a91" d="M0 17h3v-2h4v1h2v2H0zM39 20h9v1h-9zM43 18h5v1h-5z"/>
+  <path fill="#543b85" d="M0 28h3v-4h2v4h2v5h4v-4h3v15H0zM35 31h4v-4h3v3h3v-5h3v19H35z"/>
+  <path fill="#211d50" d="M0 34h4v-3h4v7h7v10H0zM34 35h6v3h3v-6h5v16H34z"/>
+  <path fill="#ffb677" d="M1 36h1v2H1zM5 33h2v1H5zM5 36h1v2H5zM44 34h2v1h-2zM44 37h1v1h-1zM46 40h1v2h-1z"/>
+  <!-- Hoodie and collar -->
+  <path fill="#100f2d" d="M3 48v-4h2v-3h4v-2h3v-3h4v-3h16v3h4v3h3v2h4v3h2v4z"/>
+  <path fill="#6350b9" d="M5 48v-3h2v-3h5v-3h5v-3h14v3h5v3h5v3h2v3z"/>
+  <path fill="#9984f4" d="M7 45v-3h5v-3h5v2h-3v2h-4v2zM33 40h3v2h5v3h-3v-2h-5z"/>
+  <path fill="#302557" d="M12 48v-4h2v-2h3v-5h14v5h4v2h2v4z"/>
+  <path fill="#171737" d="M16 37h16v4h-2v2h-2v2h-2v2h-4v-2h-2v-2h-2v-2h-2z"/>
+  <path fill="#bb6151" d="M19 33h10v7h-2v2h-5v-1h-3z"/>
+  <path fill="#f49b62" d="M21 37h7v3h-2v1h-5z"/>
+  <path fill="#fff1c5" d="M16 44h1v4h-1zM32 44h1v4h-1z"/>
+  <!-- Hair, face and headphones -->
+  <path fill="#100f2d" d="M8 16h2v-5h3V8h4V6h5V4h6v2h5v2h3v3h2v4h2v5h-2v11h-4v3h-3v2h-3v2h-8v-2h-4v-2h-2v-3h-4v-8H8z"/>
+  <path fill="#b9584d" d="M14 20h21v11h-2v2h-3v2h-3v1h-7v-2h-3v-2h-2v-4h-1z"/>
+  <path fill="#f5a66e" d="M17 18h16v3h2v9h-2v2h-3v2h-9v-2h-2v-2h-2z"/>
+  <path fill="#ffd08a" d="M32 21h3v8h-1v-4h-2zM26 27h2v2h-2z"/>
+  <path fill="#15142f" d="M19 23h4v1h-4zM29 23h4v1h-4zM21 25h2v3h-2zM30 25h2v3h-2zM24 31h4v1h-4zM28 30h1v1h-1z"/>
+  <path fill="#da6e56" d="M18 28h3v1h-3zM31 28h3v1h-3z"/>
+  <path fill="#19193e" d="M11 20v-6h3v-3h3V9h4V7h8v2h4v2h2v3h2v7h-4v-2h-3v-3h-2v3h-3v2h-4v-3h-2v4h-2v4h-4v-6z"/>
+  <path fill="#393469" d="M14 16v-3h3v-2h6v2h-4v2h-3v1zM24 10h5v2h-5zM29 12h4v2h-4zM20 16h4v1h-4z"/>
+  <path fill="#ffae76" d="M33 9h2v3h-2zM35 12h2v3h-2zM37 15h1v4h-1z"/>
+  <path fill="#369999" d="M10 22v-7h2v-4h3V8h4V7h8v2h-7v1h-4v3h-2v3h-2v6z"/>
+  <path fill="#8affd9" d="M10 19v-5h2v-3h2v3h-2v5zM15 9h3v1h-3zM19 7h6v1h-6z"/>
+  <path fill="#100f2d" d="M8 21h2v-2h5v2h2v10h-2v2h-5v-2H8z"/>
+  <path fill="#3ca1ac" d="M10 22h5v9h-5zM36 22h2v8h-2z"/>
+  <path fill="#8affd9" d="M10 22h4v2h-2v5h-2zM36 22h1v5h-1z"/>
+</svg>
